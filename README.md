@@ -26,4 +26,4 @@ I build fast, friendly web apps with **Next.js, React and TypeScript**, and I'm 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-simartoor-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simartoor)
 [![Email](https://img.shields.io/badge/Email-itsharsimartoor%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:itsharsimartoor@gmail.com)
-[Portfolio](https://simar-portfolio-resume.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-simar--portfolio--resume.vercel.app-FF5A36?logo=vercel&logoColor=white)](https://simar-portfolio-resume.vercel.app)
