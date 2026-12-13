@@ -1,12 +1,10 @@
 # Hey there, I'm Simar 👋
 
-**Frontend developer** and third-year Computer Science student at **Ateneo de Davao University**, Philippines.
-I build fast, friendly web apps with **Next.js, React and TypeScript**, and I'm comfortable on the backend with **NestJS, PostgreSQL and Prisma**.
+**Full-stack developer** and third-year Computer Science student at **Ateneo de Davao University**, Philippines. I build web apps end to end, from the screens people touch to the database behind them, with **Next.js, React and TypeScript** on the frontend and **NestJS, PostgreSQL, Prisma and Drizzle** on the backend.
 
 - 🏆 **1st Runner-Up & Fastest Solver**, Computer Programming Contest, Region XI IT Olympiad 2026
 - 🚀 **1st Runner-Up, Best Start-Up**, LIFTOFF: The SBG Expo 2026, for [Aral](https://github.com/HarsimarToor/aral)
-- 🌱 Open to **frontend internships / OJT (summer 2027)** and **freelance web projects**, on-site in Davao or remote
-
+- 🌱 Open to **full-stack and frontend internships / OJT (summer 2027)** and **freelance web projects**, on-site in Davao or remote
 ---
 
 ## 🛠️ What I work with
